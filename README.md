@@ -1,2 +1,63 @@
-# cyberinsights-security-checklists
-Open-source cybersecurity checklists, CISA KEV verification worksheets, software supply chain review templates, and Canadian compliance registers maintained by CyberInsights (https://cyberinsights.ca).
+# CyberInsights Security Checklists & Evidence Registers
+
+Open-source, practitioner-ready CSV checklists, verification worksheets, and incident evidence registers maintained by [CyberInsights](https://cyberinsights.ca/).
+
+Every CSV file in this repository pairs with a full technical guide, verification runbook, or CISA KEV triage brief on [cyberinsights.ca](https://cyberinsights.ca/).
+
+## Quick Links
+- [Live CISA KEV Threat Intelligence Dashboard](https://cyberinsights.ca/threat-intelligence/)
+- [AI Security Hub](https://cyberinsights.ca/ai-security/)
+- [Cybersecurity Frameworks (NIST CSF 2.0, ISO 27001, SOC 2, NIST 800-53, CIS)](https://cyberinsights.ca/frameworks/)
+- [CyberBlogs & Practical Guides](https://cyberinsights.ca/insights/)
+
+## Software Supply Chain & Build Integrity
+
+| Checklist / Worksheet | CSV File | Companion Guide |
+| --- | --- | --- |
+| Software Supply Chain Security Review Checklist | [supply-chain/software-supply-chain-review-checklist.csv](supply-chain/software-supply-chain-review-checklist.csv) | [Read guide](https://cyberinsights.ca/insights/software-supply-chain/) |
+
+## Practical Security Reading Paths
+
+| Checklist / Worksheet | CSV File | Companion Guide |
+| --- | --- | --- |
+| Governance Evidence Worksheet | [reading-paths/governance.csv](reading-paths/governance.csv) | [Read guide](https://cyberinsights.ca/insights/#path-governance) |
+| Identity Evidence Worksheet | [reading-paths/identity.csv](reading-paths/identity.csv) | [Read guide](https://cyberinsights.ca/insights/#path-identity) |
+| Vulnerability Evidence Worksheet | [reading-paths/vulnerability.csv](reading-paths/vulnerability.csv) | [Read guide](https://cyberinsights.ca/insights/#path-vulnerability) |
+| WAF Evidence Worksheet | [reading-paths/waf.csv](reading-paths/waf.csv) | [Read guide](https://cyberinsights.ca/insights/#path-waf) |
+
+## AI & Agentic Security
+
+| Checklist / Worksheet | CSV File | Companion Guide |
+| --- | --- | --- |
+| MONAI Label CVE 2026 133968 Exposure Response | [ai-security/monai-label-cve-2026-133968-exposure-response-evidence-register.csv](ai-security/monai-label-cve-2026-133968-exposure-response-evidence-register.csv) | [Read guide](https://cyberinsights.ca/insights/daily/monai-label-cve-2026-133968-exposure-response/) |
+| Shadow Agentic AI Governance | [ai-security/shadow-agentic-ai-governance-evidence-worksheet.csv](ai-security/shadow-agentic-ai-governance-evidence-worksheet.csv) | [Read guide](https://cyberinsights.ca/insights/daily/shadow-agentic-ai-governance/) |
+| Exposed Cloud Credentials Contain Investigate Verify | [ai-security/exposed-cloud-credentials-contain-investigate-verify-evidence-register.csv](ai-security/exposed-cloud-credentials-contain-investigate-verify-evidence-register.csv) | [Read guide](https://cyberinsights.ca/insights/exposed-cloud-credentials-contain-investigate-verify/) |
+| Incident Response Clock Detection Containment Evidence | [ai-security/incident-response-clock-detection-containment-evidence-evidence-register.csv](ai-security/incident-response-clock-detection-containment-evidence-evidence-register.csv) | [Read guide](https://cyberinsights.ca/insights/incident-response-clock-detection-containment-evidence/) |
+
+## Cloud & Identity Incident Evidence
+
+| Checklist / Worksheet | CSV File | Companion Guide |
+| --- | --- | --- |
+| 1password Backend Breach Developer Data Access | [cloud-identity/1password-backend-breach-developer-data-access-evidence-register.csv](cloud-identity/1password-backend-breach-developer-data-access-evidence-register.csv) | [Read guide](https://cyberinsights.ca/insights/daily/1password-backend-breach-developer-data-access/) |
+| Inception Voice Phishing SSO Defensive Decisions | [cloud-identity/inception-voice-phishing-sso-defensive-decisions-evidence-register.csv](cloud-identity/inception-voice-phishing-sso-defensive-decisions-evidence-register.csv) | [Read guide](https://cyberinsights.ca/insights/daily/inception-voice-phishing-sso-defensive-decisions/) |
+
+## Vulnerability, Patch & Incident Response
+
+| Checklist / Worksheet | CSV File | Companion Guide |
+| --- | --- | --- |
+| Acronis Backup CVE 2026 87887 cPanel Plesk Response | [incident-and-kev/acronis-backup-cve-2026-87887-cpanel-plesk-response-evidence-register.csv](incident-and-kev/acronis-backup-cve-2026-87887-cpanel-plesk-response-evidence-register.csv) | [Read guide](https://cyberinsights.ca/insights/daily/acronis-backup-cve-2026-87887-cpanel-plesk-response/) |
+| Azure Api Management CVE 2026 139934 Credential Rotation | [incident-and-kev/azure-api-management-cve-2026-139934-credential-rotation-evidence-register.csv](incident-and-kev/azure-api-management-cve-2026-139934-credential-rotation-evidence-register.csv) | [Read guide](https://cyberinsights.ca/insights/daily/azure-api-management-cve-2026-139934-credential-rotation/) |
+| Black Friday Cybersecurity Shopping Business Guide | [incident-and-kev/black-friday-cybersecurity-shopping-business-guide-evidence-worksheet.csv](incident-and-kev/black-friday-cybersecurity-shopping-business-guide-evidence-worksheet.csv) | [Read guide](https://cyberinsights.ca/insights/daily/black-friday-cybersecurity-shopping-business-guide/) |
+| Monday Patch Exposure Action Brief December 7 2026 | [incident-and-kev/monday-patch-exposure-action-brief-december-7-2026-evidence-register.csv](incident-and-kev/monday-patch-exposure-action-brief-december-7-2026-evidence-register.csv) | [Read guide](https://cyberinsights.ca/insights/daily/monday-patch-exposure-action-brief-december-7-2026/) |
+| Monday Patch Exposure Action Brief November 30 2026 | [incident-and-kev/monday-patch-exposure-action-brief-november-30-2026-evidence-register.csv](incident-and-kev/monday-patch-exposure-action-brief-november-30-2026-evidence-register.csv) | [Read guide](https://cyberinsights.ca/insights/daily/monday-patch-exposure-action-brief-november-30-2026/) |
+| PAN-OS Fragnesia Management Interface Response | [incident-and-kev/pan-os-fragnesia-management-interface-response-evidence-register.csv](incident-and-kev/pan-os-fragnesia-management-interface-response-evidence-register.csv) | [Read guide](https://cyberinsights.ca/insights/daily/pan-os-fragnesia-management-interface-response/) |
+| PQC Crypto Agility Readiness | [incident-and-kev/pqc-crypto-agility-readiness-evidence-worksheet.csv](incident-and-kev/pqc-crypto-agility-readiness-evidence-worksheet.csv) | [Read guide](https://cyberinsights.ca/insights/daily/pqc-crypto-agility-readiness/) |
+| VMware vCenter Auth Bypass CVE 2026 123890 Detection Mitigation | [incident-and-kev/vmware-vcenter-auth-bypass-cve-2026-123890-detection-mitigation-evidence-register.csv](incident-and-kev/vmware-vcenter-auth-bypass-cve-2026-123890-detection-mitigation-evidence-register.csv) | [Read guide](https://cyberinsights.ca/insights/daily/vmware-vcenter-auth-bypass-cve-2026-123890-detection-mitigation/) |
+| Edge Device Patch Verification After Update | [incident-and-kev/edge-device-patch-verification-after-update-evidence-register.csv](incident-and-kev/edge-device-patch-verification-after-update-evidence-register.csv) | [Read guide](https://cyberinsights.ca/insights/edge-device-patch-verification-after-update/) |
+| Vulnerability Prioritization Evidence Exposure Business Risk | [incident-and-kev/vulnerability-prioritization-evidence-exposure-business-risk-evidence-register.csv](incident-and-kev/vulnerability-prioritization-evidence-exposure-business-risk-evidence-register.csv) | [Read guide](https://cyberinsights.ca/insights/vulnerability-prioritization-evidence-exposure-business-risk/) |
+
+## Usage & License
+
+Download any CSV directly into Excel, Google Sheets, or your internal GRC/SOC ticket tracker. Keep private evidence and customer data inside your own approved systems.
+
+Released under the MIT License.
