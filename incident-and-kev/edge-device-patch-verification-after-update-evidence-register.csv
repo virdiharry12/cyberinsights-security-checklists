@@ -1,0 +1,1 @@
+Device/Node,Role (VPN/Proxy/LB),HA State (Active/Standby),Target Build,Running Process/Booted Slot,Mgmt Plane Isolated (Y/N),Untrusted Deny Verified,Traffic Test,Rollback Artifact & Expiry,Owner,Next Review
