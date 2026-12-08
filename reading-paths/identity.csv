@@ -1,0 +1,6 @@
+Step,Check,Evidence reference,Owner,Result,Next review
+1,"Define the in-scope applications and identities",,,,
+2,"Check approved authentication and blocked fallback",,,,
+3,"Test recovery with authorized test accounts",,,,
+4,"Review trust boundaries and unintended public access",,,,
+5,"Retain sanitized events and document visibility gaps",,,,
