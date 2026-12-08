@@ -1,0 +1,6 @@
+Step,Check,Evidence reference,Owner,Result,Next review
+1,"Identify inspected request paths and protocols",,,,
+2,"Review direct-origin and internal bypass paths",,,,
+3,"Verify authorized client workflows still succeed",,,,
+4,"Review destination restrictions and application permissions",,,,
+5,"Record monitoring, rollback and the supported fix",,,,
