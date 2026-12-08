@@ -40,6 +40,7 @@ Every CSV file in this repository pairs with a full technical guide, verificatio
 | --- | --- | --- |
 | 1password Backend Breach Developer Data Access | [cloud-identity/1password-backend-breach-developer-data-access-evidence-register.csv](cloud-identity/1password-backend-breach-developer-data-access-evidence-register.csv) | [Read guide](https://cyberinsights.ca/insights/daily/1password-backend-breach-developer-data-access/) |
 | Inception Voice Phishing SSO Defensive Decisions | [cloud-identity/inception-voice-phishing-sso-defensive-decisions-evidence-register.csv](cloud-identity/inception-voice-phishing-sso-defensive-decisions-evidence-register.csv) | [Read guide](https://cyberinsights.ca/insights/daily/inception-voice-phishing-sso-defensive-decisions/) |
+| Verify Entra Id Conditional Access Mfa | [cloud-identity/verify-entra-id-conditional-access-mfa-evidence-register.csv](cloud-identity/verify-entra-id-conditional-access-mfa-evidence-register.csv) | [Read guide](https://cyberinsights.ca/insights/daily/verify-entra-id-conditional-access-mfa/) |
 
 ## Vulnerability, Patch & Incident Response
 
@@ -54,6 +55,7 @@ Every CSV file in this repository pairs with a full technical guide, verificatio
 | PQC Crypto Agility Readiness | [incident-and-kev/pqc-crypto-agility-readiness-evidence-worksheet.csv](incident-and-kev/pqc-crypto-agility-readiness-evidence-worksheet.csv) | [Read guide](https://cyberinsights.ca/insights/daily/pqc-crypto-agility-readiness/) |
 | VMware vCenter Auth Bypass CVE 2026 123890 Detection Mitigation | [incident-and-kev/vmware-vcenter-auth-bypass-cve-2026-123890-detection-mitigation-evidence-register.csv](incident-and-kev/vmware-vcenter-auth-bypass-cve-2026-123890-detection-mitigation-evidence-register.csv) | [Read guide](https://cyberinsights.ca/insights/daily/vmware-vcenter-auth-bypass-cve-2026-123890-detection-mitigation/) |
 | Edge Device Patch Verification After Update | [incident-and-kev/edge-device-patch-verification-after-update-evidence-register.csv](incident-and-kev/edge-device-patch-verification-after-update-evidence-register.csv) | [Read guide](https://cyberinsights.ca/insights/edge-device-patch-verification-after-update/) |
+| PIPEDA 24 Month Breach Register Template | [incident-and-kev/pipeda-24-month-breach-register-template-pipeda-24-month-breach-register-template.csv](incident-and-kev/pipeda-24-month-breach-register-template-pipeda-24-month-breach-register-template.csv) | [Read guide](https://cyberinsights.ca/insights/pipeda-24-month-breach-register-template/) |
 | Vulnerability Prioritization Evidence Exposure Business Risk | [incident-and-kev/vulnerability-prioritization-evidence-exposure-business-risk-evidence-register.csv](incident-and-kev/vulnerability-prioritization-evidence-exposure-business-risk-evidence-register.csv) | [Read guide](https://cyberinsights.ca/insights/vulnerability-prioritization-evidence-exposure-business-risk/) |
 
 ## Usage & License
