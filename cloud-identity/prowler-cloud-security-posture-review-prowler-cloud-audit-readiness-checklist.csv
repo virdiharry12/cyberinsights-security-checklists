@@ -1,0 +1,13 @@
+gate_id,phase,control_check,provider_scope,verification_evidence,nist_csf_2_ref,iso_27001_2022_ref,owner,status,review_date
+PRW-01,Setup,Pin Prowler release version (e.g. 5.54.0) in pipx or container digest,All,"prowler -v output or immutable container digest in CI log",ID.AM-02,A.8.9,,Pending,
+PRW-02,Auth,Provision strictly read-only credentials (no write or Fixer permissions),All,"IAM Assumed Role policy / Azure Reader RBAC / Entra App Graph Read-only export",PR.AA-05,A.5.15,,Pending,
+PRW-03,Auth,Prefer temporary Assumed Role or App Certificate over static keys/secrets,AWS / M365,"STS AssumeRole trust policy with External ID or Entra certificate thumbprint",PR.AA-01,A.5.17,,Pending,
+PRW-04,Scope,Confirm cloud partition support (note Azure Gov and M365 DoD exclusions),Azure / M365,"Documented in-scope vs. out-of-scope tenant and subscription list",GV.OC-03,A.5.31,,Pending,
+PRW-05,Scope,Start with bounded pilot (--services iam s3 or target compliance profile),All,"Recorded CLI flags and non-production sandbox account ID",ID.RA-01,A.5.36,,Pending,
+PRW-06,Execution,Verify CloudTrail / Activity Logs show only read-only API calls,AWS / Azure,"Read-only Describe/Get/List audit trail with zero mutating events",DE.CM-09,A.8.15,,Pending,
+PRW-07,Telemetry,Inspect execution logs for AccessDenied or throttled API checks,All,"Skipped-check and error count recorded beside pass/fail totals",DE.AE-02,A.8.16,,Pending,
+PRW-08,Governance,Record every mutelist suppression with owner, ticket ID, and expiry date,All,"Version-controlled mutelist YAML with quarterly review date",GV.RM-02,A.5.35,,Pending,
+PRW-09,Compliance,Track manual CIS/ISO benchmark requirements separately from automated checks,All,"Manual review log (e.g. 17 manual CIS AWS 7.0 Bedrock items)",ID.RA-01,A.5.36,,Pending,
+PRW-10,Custody,Store CSV, HTML, and JSON-OCSF outputs in encrypted restricted repositories,All,"RBAC policy and encryption-at-rest verification for findings vault",PR.DS-01,A.5.33,,Pending,
+PRW-11,Runtime,Pair passing posture checks with runtime proof (Sign-in logs, patch proof),Identity / Cloud,"Linked runtime verification ticket (e.g. Entra SigninLogs or live process check)",PR.AA-03,A.8.8,,Pending,
+PRW-12,Maintenance,Record Prowler version on quarterly trend charts to explain benchmark drift,All,"Release-notes diff recorded when upgrading Prowler versions",GV.OV-03,A.5.35,,Pending,
