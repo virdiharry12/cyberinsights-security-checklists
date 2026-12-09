@@ -41,6 +41,7 @@ Every CSV file in this repository pairs with a full technical guide, verificatio
 | 1password Backend Breach Developer Data Access | [cloud-identity/1password-backend-breach-developer-data-access-evidence-register.csv](cloud-identity/1password-backend-breach-developer-data-access-evidence-register.csv) | [Read guide](https://cyberinsights.ca/insights/daily/1password-backend-breach-developer-data-access/) |
 | Inception Voice Phishing SSO Defensive Decisions | [cloud-identity/inception-voice-phishing-sso-defensive-decisions-evidence-register.csv](cloud-identity/inception-voice-phishing-sso-defensive-decisions-evidence-register.csv) | [Read guide](https://cyberinsights.ca/insights/daily/inception-voice-phishing-sso-defensive-decisions/) |
 | Verify Entra Id Conditional Access Mfa | [cloud-identity/verify-entra-id-conditional-access-mfa-evidence-register.csv](cloud-identity/verify-entra-id-conditional-access-mfa-evidence-register.csv) | [Read guide](https://cyberinsights.ca/insights/daily/verify-entra-id-conditional-access-mfa/) |
+| Prowler Cloud Security Posture Review | [cloud-identity/prowler-cloud-security-posture-review-prowler-cloud-audit-readiness-checklist.csv](cloud-identity/prowler-cloud-security-posture-review-prowler-cloud-audit-readiness-checklist.csv) | [Read guide](https://cyberinsights.ca/insights/prowler-cloud-security-posture-review/) |
 
 ## Vulnerability, Patch & Incident Response
 
