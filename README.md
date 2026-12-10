@@ -33,6 +33,7 @@ Every CSV file in this repository pairs with a full technical guide, verificatio
 | Shadow Agentic AI Governance | [ai-security/shadow-agentic-ai-governance-evidence-worksheet.csv](ai-security/shadow-agentic-ai-governance-evidence-worksheet.csv) | [Read guide](https://cyberinsights.ca/insights/daily/shadow-agentic-ai-governance/) |
 | Exposed Cloud Credentials Contain Investigate Verify | [ai-security/exposed-cloud-credentials-contain-investigate-verify-evidence-register.csv](ai-security/exposed-cloud-credentials-contain-investigate-verify-evidence-register.csv) | [Read guide](https://cyberinsights.ca/insights/exposed-cloud-credentials-contain-investigate-verify/) |
 | Incident Response Clock Detection Containment Evidence | [ai-security/incident-response-clock-detection-containment-evidence-evidence-register.csv](ai-security/incident-response-clock-detection-containment-evidence-evidence-register.csv) | [Read guide](https://cyberinsights.ca/insights/incident-response-clock-detection-containment-evidence/) |
+| MCP Server Security Checklist | [ai-security/mcp-server-security-checklist-mcp-server-security-checklist.csv](ai-security/mcp-server-security-checklist-mcp-server-security-checklist.csv) | [Read guide](https://cyberinsights.ca/insights/mcp-server-security-checklist/) |
 
 ## Cloud & Identity Incident Evidence
 
