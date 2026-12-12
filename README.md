@@ -62,6 +62,7 @@ Every CSV file in this repository pairs with a full technical guide, verificatio
 | Edge Device Patch Verification After Update | [incident-and-kev/edge-device-patch-verification-after-update-evidence-register.csv](incident-and-kev/edge-device-patch-verification-after-update-evidence-register.csv) | [Read guide](https://cyberinsights.ca/insights/edge-device-patch-verification-after-update/) |
 | PIPEDA 24 Month Breach Register Template | [incident-and-kev/pipeda-24-month-breach-register-template-pipeda-24-month-breach-register-template.csv](incident-and-kev/pipeda-24-month-breach-register-template-pipeda-24-month-breach-register-template.csv) | [Read guide](https://cyberinsights.ca/insights/pipeda-24-month-breach-register-template/) |
 | Vulnerability Prioritization Evidence Exposure Business Risk | [incident-and-kev/vulnerability-prioritization-evidence-exposure-business-risk-evidence-register.csv](incident-and-kev/vulnerability-prioritization-evidence-exposure-business-risk-evidence-register.csv) | [Read guide](https://cyberinsights.ca/insights/vulnerability-prioritization-evidence-exposure-business-risk/) |
+| When WAF Virtual Patch Helps Coverage Limits | [incident-and-kev/when-waf-virtual-patch-helps-coverage-limits-waf-virtual-patch-coverage-checklist.csv](incident-and-kev/when-waf-virtual-patch-helps-coverage-limits-waf-virtual-patch-coverage-checklist.csv) | [Read guide](https://cyberinsights.ca/insights/when-waf-virtual-patch-helps-coverage-limits/) |
 
 ## Usage & License
 
