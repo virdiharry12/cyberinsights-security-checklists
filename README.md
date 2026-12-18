@@ -5,10 +5,22 @@ Open-source, practitioner-ready CSV checklists, verification worksheets, and inc
 Every CSV file in this repository pairs with a full technical guide, verification runbook, or CISA KEV triage brief on [cyberinsights.ca](https://cyberinsights.ca/).
 
 ## Quick Links
+- [Free Cybersecurity Checklists & Playbooks Hub](https://cyberinsights.ca/insights/security-checklists/)
 - [Live CISA KEV Threat Intelligence Dashboard](https://cyberinsights.ca/threat-intelligence/)
-- [AI Security Hub](https://cyberinsights.ca/ai-security/)
+- [AI Security & MCP Hub](https://cyberinsights.ca/ai-security/)
 - [Cybersecurity Frameworks (NIST CSF 2.0, ISO 27001, SOC 2, NIST 800-53, CIS)](https://cyberinsights.ca/frameworks/)
 - [CyberBlogs & Practical Guides](https://cyberinsights.ca/insights/)
+
+## Featured Practitioner Playbooks & Guides
+- [Cisco ASA & FTD CVE-2026-131524 (CVSS 10.0) 5-Stage Playbook](https://cyberinsights.ca/insights/daily/cisco-asa-ftd-cve-2026-131524-rce-playbook/)
+- [Prowler Cloud Security Posture Review (AWS, Azure, M365 & Kubernetes)](https://cyberinsights.ca/insights/prowler-cloud-security-posture-review/)
+- [Microsoft IIS & ASP.NET CVE-2026-142748 (NemesIIS) Response & MachineKey Rotation](https://cyberinsights.ca/insights/daily/microsoft-iis-aspnet-cve-2026-142748-nemesiis-response/)
+- [Verify Entra ID Conditional Access & MFA Enforcement](https://cyberinsights.ca/insights/daily/verify-entra-id-conditional-access-mfa/)
+- [MITRE ATT&CK T1539 & T1550.004: Stolen Session Cookie Investigation](https://cyberinsights.ca/insights/daily/mitre-attack-stolen-web-session-cookie-investigation/)
+- [MITRE ATT&CK T1078.004: Cloud Account Compromise Triage](https://cyberinsights.ca/insights/daily/mitre-attack-t1078-004-cloud-account-compromise-triage/)
+- [Free PIPEDA 24-Month Breach Register Template & RROSH Guide](https://cyberinsights.ca/insights/pipeda-24-month-breach-register-template/)
+- [CISA CIRCIA 72-Hour Cyber Incident Reporting Playbook](https://cyberinsights.ca/insights/cisa-circia-72-hour-incident-reporting-playbook/)
+- [Software Supply Chain Security: Best Practices & CSV Checklist](https://cyberinsights.ca/insights/software-supply-chain/)
 
 ## Software Supply Chain & Build Integrity
 
