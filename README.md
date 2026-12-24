@@ -49,6 +49,7 @@ Every CSV file in this repository pairs with a full technical guide, verificatio
 | Incident Response Clock Detection Containment Evidence | [ai-security/incident-response-clock-detection-containment-evidence-evidence-register.csv](ai-security/incident-response-clock-detection-containment-evidence-evidence-register.csv) | [Read guide](https://cyberinsights.ca/insights/incident-response-clock-detection-containment-evidence/) |
 | MCP Server Security Checklist | [ai-security/mcp-server-security-checklist-mcp-server-security-checklist.csv](ai-security/mcp-server-security-checklist-mcp-server-security-checklist.csv) | [Read guide](https://cyberinsights.ca/insights/mcp-server-security-checklist/) |
 | Rfc 8707 Oauth AI Agent Tokens | [ai-security/rfc-8707-oauth-ai-agent-tokens-rfc-8707-ai-agent-oauth-checklist.csv](ai-security/rfc-8707-oauth-ai-agent-tokens-rfc-8707-ai-agent-oauth-checklist.csv) | [Read guide](https://cyberinsights.ca/insights/rfc-8707-oauth-ai-agent-tokens/) |
+| Shadow AI Discovery Saas Oauth Audit | [ai-security/shadow-ai-discovery-saas-oauth-audit-shadow-ai-discovery-saas-oauth-audit-checklist.csv](ai-security/shadow-ai-discovery-saas-oauth-audit-shadow-ai-discovery-saas-oauth-audit-checklist.csv) | [Read guide](https://cyberinsights.ca/insights/shadow-ai-discovery-saas-oauth-audit/) |
 
 ## Cloud & Identity Incident Evidence
 
